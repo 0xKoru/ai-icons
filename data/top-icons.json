@@ -1,0 +1,455 @@
+{
+  "_readme": "Top 50 universal UI icons mapped across all libraries. Use this to find the correct name per library.",
+  "_format": "{ iconConcept: { library: 'name-in-that-library' } }",
+
+  "home": {
+    "lucide": "home",
+    "tabler": "home",
+    "heroicons": "home",
+    "feather": "home",
+    "remix": "home-line",
+    "bootstrap": "house",
+    "sf-symbols": "house"
+  },
+  "search": {
+    "lucide": "search",
+    "tabler": "search",
+    "heroicons": "magnifying-glass",
+    "feather": "search",
+    "remix": "search-line",
+    "bootstrap": "search",
+    "sf-symbols": "magnifyingglass"
+  },
+  "user": {
+    "lucide": "user",
+    "tabler": "user",
+    "heroicons": "user",
+    "feather": "user",
+    "remix": "user-line",
+    "bootstrap": "person",
+    "sf-symbols": "person"
+  },
+  "menu / hamburger": {
+    "lucide": "menu",
+    "tabler": "menu",
+    "heroicons": "bars-3",
+    "feather": "menu",
+    "remix": "menu-line",
+    "bootstrap": "list",
+    "sf-symbols": "line.3.horizontal"
+  },
+  "settings / gear": {
+    "lucide": "settings",
+    "tabler": "settings",
+    "heroicons": "cog-6-tooth",
+    "feather": "settings",
+    "remix": "settings-line",
+    "bootstrap": "gear",
+    "sf-symbols": "gear"
+  },
+  "bell / notifications": {
+    "lucide": "bell",
+    "tabler": "bell",
+    "heroicons": "bell",
+    "feather": "bell",
+    "remix": "notification-line",
+    "bootstrap": "bell",
+    "sf-symbols": "bell"
+  },
+  "heart / like": {
+    "lucide": "heart",
+    "tabler": "heart",
+    "heroicons": "heart",
+    "feather": "heart",
+    "remix": "heart-line",
+    "bootstrap": "heart",
+    "sf-symbols": "heart"
+  },
+  "star / favorite": {
+    "lucide": "star",
+    "tabler": "star",
+    "heroicons": "star",
+    "feather": "star",
+    "remix": "star-line",
+    "bootstrap": "star",
+    "sf-symbols": "star"
+  },
+  "close / x": {
+    "lucide": "x",
+    "tabler": "x",
+    "heroicons": "x-mark",
+    "feather": "x",
+    "remix": "close-line",
+    "bootstrap": "x-lg",
+    "sf-symbols": "xmark"
+  },
+  "plus / add": {
+    "lucide": "plus",
+    "tabler": "plus",
+    "heroicons": "plus",
+    "feather": "plus",
+    "remix": "add-line",
+    "bootstrap": "plus",
+    "sf-symbols": "plus"
+  },
+  "minus / remove": {
+    "lucide": "minus",
+    "tabler": "minus",
+    "heroicons": "minus",
+    "feather": "minus",
+    "remix": "subtract-line",
+    "bootstrap": "dash",
+    "sf-symbols": "minus"
+  },
+  "check / done": {
+    "lucide": "check",
+    "tabler": "check",
+    "heroicons": "check",
+    "feather": "check",
+    "remix": "check-line",
+    "bootstrap": "check",
+    "sf-symbols": "checkmark"
+  },
+  "edit / pencil": {
+    "lucide": "edit",
+    "tabler": "edit",
+    "heroicons": "pencil-square",
+    "feather": "edit-2",
+    "remix": "edit-line",
+    "bootstrap": "pencil",
+    "sf-symbols": "square.and.pencil"
+  },
+  "trash / delete": {
+    "lucide": "trash-2",
+    "tabler": "trash",
+    "heroicons": "trash",
+    "feather": "trash-2",
+    "remix": "delete-bin-line",
+    "bootstrap": "trash3",
+    "sf-symbols": "trash"
+  },
+  "eye / visible": {
+    "lucide": "eye",
+    "tabler": "eye",
+    "heroicons": "eye",
+    "feather": "eye",
+    "remix": "eye-line",
+    "bootstrap": "eye",
+    "sf-symbols": "eye"
+  },
+  "eye-off / hidden": {
+    "lucide": "eye-off",
+    "tabler": "eye-off",
+    "heroicons": "eye-slash",
+    "feather": "eye-off",
+    "remix": "eye-off-line",
+    "bootstrap": "eye-slash",
+    "sf-symbols": "eye.slash"
+  },
+  "download": {
+    "lucide": "download",
+    "tabler": "download",
+    "heroicons": "arrow-down-tray",
+    "feather": "download",
+    "remix": "download-line",
+    "bootstrap": "download",
+    "sf-symbols": "arrow.down.to.line"
+  },
+  "upload": {
+    "lucide": "upload",
+    "tabler": "upload",
+    "heroicons": "arrow-up-tray",
+    "feather": "upload",
+    "remix": "upload-line",
+    "bootstrap": "upload",
+    "sf-symbols": "arrow.up.to.line"
+  },
+  "share": {
+    "lucide": "share-2",
+    "tabler": "share",
+    "heroicons": "share",
+    "feather": "share",
+    "remix": "share-line",
+    "bootstrap": "share",
+    "sf-symbols": "square.and.arrow.up"
+  },
+  "external-link": {
+    "lucide": "external-link",
+    "tabler": "external-link",
+    "heroicons": "arrow-top-right-on-square",
+    "feather": "external-link",
+    "remix": "external-link-line",
+    "bootstrap": "box-arrow-up-right",
+    "sf-symbols": "arrow.up.right.square"
+  },
+  "mail / email": {
+    "lucide": "mail",
+    "tabler": "mail",
+    "heroicons": "envelope",
+    "feather": "mail",
+    "remix": "mail-line",
+    "bootstrap": "envelope",
+    "sf-symbols": "envelope"
+  },
+  "phone": {
+    "lucide": "phone",
+    "tabler": "phone",
+    "heroicons": "phone",
+    "feather": "phone",
+    "remix": "phone-line",
+    "bootstrap": "telephone",
+    "sf-symbols": "phone"
+  },
+  "location / map-pin": {
+    "lucide": "map-pin",
+    "tabler": "map-pin",
+    "heroicons": "map-pin",
+    "feather": "map-pin",
+    "remix": "map-pin-line",
+    "bootstrap": "geo-alt",
+    "sf-symbols": "mappin"
+  },
+  "calendar": {
+    "lucide": "calendar",
+    "tabler": "calendar",
+    "heroicons": "calendar",
+    "feather": "calendar",
+    "remix": "calendar-line",
+    "bootstrap": "calendar",
+    "sf-symbols": "calendar"
+  },
+  "clock / time": {
+    "lucide": "clock",
+    "tabler": "clock",
+    "heroicons": "clock",
+    "feather": "clock",
+    "remix": "time-line",
+    "bootstrap": "clock",
+    "sf-symbols": "clock"
+  },
+  "lock / closed": {
+    "lucide": "lock",
+    "tabler": "lock",
+    "heroicons": "lock-closed",
+    "feather": "lock",
+    "remix": "lock-line",
+    "bootstrap": "lock",
+    "sf-symbols": "lock"
+  },
+  "unlock": {
+    "lucide": "lock-open",
+    "tabler": "lock-open",
+    "heroicons": "lock-open",
+    "feather": "unlock",
+    "remix": "lock-unlock-line",
+    "bootstrap": "unlock",
+    "sf-symbols": "lock.open"
+  },
+  "alert / warning": {
+    "lucide": "alert-triangle",
+    "tabler": "alert-triangle",
+    "heroicons": "exclamation-triangle",
+    "feather": "alert-triangle",
+    "remix": "alert-line",
+    "bootstrap": "exclamation-triangle",
+    "sf-symbols": "exclamationmark.triangle"
+  },
+  "info": {
+    "lucide": "info",
+    "tabler": "info-circle",
+    "heroicons": "information-circle",
+    "feather": "info",
+    "remix": "information-line",
+    "bootstrap": "info-circle",
+    "sf-symbols": "info.circle"
+  },
+  "filter": {
+    "lucide": "filter",
+    "tabler": "filter",
+    "heroicons": "funnel",
+    "feather": "filter",
+    "remix": "filter-line",
+    "bootstrap": "funnel",
+    "sf-symbols": "line.3.horizontal.decrease.circle"
+  },
+  "grid": {
+    "lucide": "grid",
+    "tabler": "grid-pattern",
+    "heroicons": "squares-2x2",
+    "feather": "grid",
+    "remix": "grid-line",
+    "bootstrap": "grid",
+    "sf-symbols": "square.grid.2x2"
+  },
+  "list": {
+    "lucide": "list",
+    "tabler": "list",
+    "heroicons": "list-bullet",
+    "feather": "list",
+    "remix": "list-check",
+    "bootstrap": "list-ul",
+    "sf-symbols": "list.bullet"
+  },
+  "image / photo": {
+    "lucide": "image",
+    "tabler": "photo",
+    "heroicons": "photo",
+    "feather": "image",
+    "remix": "image-line",
+    "bootstrap": "image",
+    "sf-symbols": "photo"
+  },
+  "camera": {
+    "lucide": "camera",
+    "tabler": "camera",
+    "heroicons": "camera",
+    "feather": "camera",
+    "remix": "camera-line",
+    "bootstrap": "camera",
+    "sf-symbols": "camera"
+  },
+  "moon / dark-mode": {
+    "lucide": "moon",
+    "tabler": "moon",
+    "heroicons": "moon",
+    "feather": "moon",
+    "remix": "moon-line",
+    "bootstrap": "moon",
+    "sf-symbols": "moon"
+  },
+  "sun / light-mode": {
+    "lucide": "sun",
+    "tabler": "sun",
+    "heroicons": "sun",
+    "feather": "sun",
+    "remix": "sun-line",
+    "bootstrap": "sun",
+    "sf-symbols": "sun.max"
+  },
+  "bookmark": {
+    "lucide": "bookmark",
+    "tabler": "bookmark",
+    "heroicons": "bookmark",
+    "feather": "bookmark",
+    "remix": "bookmark-line",
+    "bootstrap": "bookmark",
+    "sf-symbols": "bookmark"
+  },
+  "tag / label": {
+    "lucide": "tag",
+    "tabler": "tag",
+    "heroicons": "tag",
+    "feather": "tag",
+    "remix": "price-tag-line",
+    "bootstrap": "tag",
+    "sf-symbols": "tag"
+  },
+  "folder": {
+    "lucide": "folder",
+    "tabler": "folder",
+    "heroicons": "folder",
+    "feather": "folder",
+    "remix": "folder-line",
+    "bootstrap": "folder",
+    "sf-symbols": "folder"
+  },
+  "file": {
+    "lucide": "file-text",
+    "tabler": "file-text",
+    "heroicons": "document-text",
+    "feather": "file-text",
+    "remix": "file-text-line",
+    "bootstrap": "file-text",
+    "sf-symbols": "doc.text"
+  },
+  "send / submit": {
+    "lucide": "send",
+    "tabler": "send",
+    "heroicons": "paper-airplane",
+    "feather": "send",
+    "remix": "send-plane-line",
+    "bootstrap": "send",
+    "sf-symbols": "paperplane"
+  },
+  "message / chat": {
+    "lucide": "message-circle",
+    "tabler": "message-circle",
+    "heroicons": "chat-bubble-left",
+    "feather": "message-circle",
+    "remix": "chat-1-line",
+    "bootstrap": "chat",
+    "sf-symbols": "bubble.left"
+  },
+  "globe / world": {
+    "lucide": "globe",
+    "tabler": "world",
+    "heroicons": "globe-alt",
+    "feather": "globe",
+    "remix": "global-line",
+    "bootstrap": "globe",
+    "sf-symbols": "globe"
+  },
+  "log-in": {
+    "lucide": "log-in",
+    "tabler": "login",
+    "heroicons": "arrow-right-on-rectangle",
+    "feather": "log-in",
+    "remix": "login-circle-line",
+    "bootstrap": "box-arrow-in-right",
+    "sf-symbols": "arrow.right.square"
+  },
+  "log-out": {
+    "lucide": "log-out",
+    "tabler": "logout",
+    "heroicons": "arrow-left-on-rectangle",
+    "feather": "log-out",
+    "remix": "logout-circle-line",
+    "bootstrap": "box-arrow-right",
+    "sf-symbols": "arrow.right.square.fill"
+  },
+  "users / team": {
+    "lucide": "users",
+    "tabler": "users",
+    "heroicons": "user-group",
+    "feather": "users",
+    "remix": "group-line",
+    "bootstrap": "people",
+    "sf-symbols": "person.2"
+  },
+  "shopping-cart": {
+    "lucide": "shopping-cart",
+    "tabler": "shopping-cart",
+    "heroicons": "shopping-cart",
+    "feather": "shopping-cart",
+    "remix": "shopping-cart-line",
+    "bootstrap": "cart",
+    "sf-symbols": "cart"
+  },
+  "credit-card / payment": {
+    "lucide": "credit-card",
+    "tabler": "credit-card",
+    "heroicons": "credit-card",
+    "feather": "credit-card",
+    "remix": "bank-card-line",
+    "bootstrap": "credit-card",
+    "sf-symbols": "creditcard"
+  },
+  "refresh / reload": {
+    "lucide": "refresh-cw",
+    "tabler": "refresh",
+    "heroicons": "arrow-path",
+    "feather": "refresh-cw",
+    "remix": "refresh-line",
+    "bootstrap": "arrow-clockwise",
+    "sf-symbols": "arrow.clockwise"
+  },
+  "copy / clipboard": {
+    "lucide": "copy",
+    "tabler": "copy",
+    "heroicons": "document-duplicate",
+    "feather": "copy",
+    "remix": "file-copy-line",
+    "bootstrap": "clipboard",
+    "sf-symbols": "doc.on.clipboard"
+  }
+}

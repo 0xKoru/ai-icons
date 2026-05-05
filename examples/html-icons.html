@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Icon Libraries — HTML/CDN Reference</title>
+
+  <!-- Bootstrap Icons (CSS class approach) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.min.css">
+
+  <!-- Remix Icons (CSS class approach) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+
+  <!-- Feather Icons (script tag approach) -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; padding: 2rem; }
+    section { margin-bottom: 3rem; }
+    h2 { border-bottom: 1px solid #e5e7eb; padding-bottom: 0.5rem; margin-bottom: 1.5rem; }
+    h3 { color: #6b7280; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.75rem; }
+    .icon-row { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; margin-bottom: 1.5rem; }
+    .icon-item { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.75rem; color: #9ca3af; }
+    .icon-item img, .icon-item svg { display: block; }
+    pre { background: #f3f4f6; border-radius: 0.5rem; padding: 1rem; overflow-x: auto; font-size: 0.8rem; }
+    code { background: #f3f4f6; padding: 0.1rem 0.3rem; border-radius: 0.25rem; font-size: 0.85rem; }
+    .demo-card { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 0.75rem; padding: 1.5rem; }
+    button { cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<h1>Icon Libraries — HTML/CDN Reference</h1>
+<p>All examples work with no build step. Copy and paste directly into any HTML file.</p>
+
+<!-- ══════════════════════════════════════════
+     1. BOOTSTRAP ICONS
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>1. Bootstrap Icons</h2>
+  <p>CSS class approach. Include one <code>&lt;link&gt;</code> tag, then use <code>bi bi-{name}</code>.</p>
+
+  <h3>Common Icons</h3>
+  <div class="icon-row">
+    <div class="icon-item"><i class="bi bi-house" style="font-size:1.5rem;"></i>house</div>
+    <div class="icon-item"><i class="bi bi-search" style="font-size:1.5rem;"></i>search</div>
+    <div class="icon-item"><i class="bi bi-person" style="font-size:1.5rem;"></i>person</div>
+    <div class="icon-item"><i class="bi bi-list" style="font-size:1.5rem;"></i>list</div>
+    <div class="icon-item"><i class="bi bi-gear" style="font-size:1.5rem;"></i>gear</div>
+    <div class="icon-item"><i class="bi bi-bell" style="font-size:1.5rem;"></i>bell</div>
+    <div class="icon-item"><i class="bi bi-heart-fill" style="font-size:1.5rem;color:#ef4444;"></i>heart-fill</div>
+    <div class="icon-item"><i class="bi bi-star-fill" style="font-size:1.5rem;color:#f59e0b;"></i>star-fill</div>
+    <div class="icon-item"><i class="bi bi-pencil" style="font-size:1.5rem;"></i>pencil</div>
+    <div class="icon-item"><i class="bi bi-trash3" style="font-size:1.5rem;color:#ef4444;"></i>trash3</div>
+    <div class="icon-item"><i class="bi bi-envelope" style="font-size:1.5rem;"></i>envelope</div>
+    <div class="icon-item"><i class="bi bi-telephone" style="font-size:1.5rem;"></i>telephone</div>
+    <div class="icon-item"><i class="bi bi-lock" style="font-size:1.5rem;"></i>lock</div>
+    <div class="icon-item"><i class="bi bi-download" style="font-size:1.5rem;"></i>download</div>
+    <div class="icon-item"><i class="bi bi-share" style="font-size:1.5rem;"></i>share</div>
+    <div class="icon-item"><i class="bi bi-github" style="font-size:1.5rem;"></i>github</div>
+    <div class="icon-item"><i class="bi bi-twitter-x" style="font-size:1.5rem;"></i>twitter-x</div>
+    <div class="icon-item"><i class="bi bi-moon" style="font-size:1.5rem;"></i>moon</div>
+    <div class="icon-item"><i class="bi bi-sun" style="font-size:1.5rem;"></i>sun</div>
+    <div class="icon-item"><i class="bi bi-box-arrow-up-right" style="font-size:1.5rem;"></i>external</div>
+  </div>
+
+  <h3>Usage Pattern</h3>
+  <pre>&lt;!-- CDN --&gt;
+&lt;link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.min.css"&gt;
+
+&lt;!-- Usage --&gt;
+&lt;i class="bi bi-house" style="font-size: 1.5rem;"&gt;&lt;/i&gt;
+&lt;i class="bi bi-heart-fill" style="font-size: 1.5rem; color: #ef4444;"&gt;&lt;/i&gt;
+
+&lt;!-- SVG file (no CSS needed) --&gt;
+&lt;img src="https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/house.svg"
+     width="24" height="24" alt="Home"&gt;</pre>
+
+  <h3>Demo: Navigation Bar</h3>
+  <div class="demo-card">
+    <nav style="display:flex;gap:2rem;align-items:center;">
+      <a href="#" style="display:flex;align-items:center;gap:0.5rem;text-decoration:none;color:#111;">
+        <i class="bi bi-house-door-fill" style="font-size:1.25rem;color:#3b82f6;"></i>
+        <span>Home</span>
+      </a>
+      <a href="#" style="display:flex;align-items:center;gap:0.5rem;text-decoration:none;color:#6b7280;">
+        <i class="bi bi-search" style="font-size:1.25rem;"></i>
+        <span>Search</span>
+      </a>
+      <a href="#" style="display:flex;align-items:center;gap:0.5rem;text-decoration:none;color:#6b7280;">
+        <i class="bi bi-bookmark" style="font-size:1.25rem;"></i>
+        <span>Saved</span>
+      </a>
+      <div style="margin-left:auto;display:flex;align-items:center;gap:1rem;">
+        <i class="bi bi-bell" style="font-size:1.25rem;color:#6b7280;cursor:pointer;"></i>
+        <i class="bi bi-person-circle" style="font-size:1.5rem;color:#6b7280;cursor:pointer;"></i>
+      </div>
+    </nav>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     2. LUCIDE (img / SVG via CDN)
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>2. Lucide Icons (SVG via CDN)</h2>
+  <p>No CSS or JS needed. Just <code>&lt;img&gt;</code> tags pointing to unpkg.</p>
+
+  <h3>Common Icons</h3>
+  <div class="icon-row">
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/home.svg" width="24" height="24">home</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/search.svg" width="24" height="24">search</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/user.svg" width="24" height="24">user</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/settings.svg" width="24" height="24">settings</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/bell.svg" width="24" height="24">bell</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/heart.svg" width="24" height="24">heart</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/star.svg" width="24" height="24">star</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/mail.svg" width="24" height="24">mail</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/phone.svg" width="24" height="24">phone</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/map-pin.svg" width="24" height="24">map-pin</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/calendar.svg" width="24" height="24">calendar</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/lock.svg" width="24" height="24">lock</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/trash-2.svg" width="24" height="24">trash-2</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/edit.svg" width="24" height="24">edit</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/download.svg" width="24" height="24">download</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/moon.svg" width="24" height="24">moon</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/sun.svg" width="24" height="24">sun</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/globe.svg" width="24" height="24">globe</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/github.svg" width="24" height="24">github</div>
+    <div class="icon-item"><img src="https://unpkg.com/lucide-static/icons/refresh-cw.svg" width="24" height="24">refresh-cw</div>
+  </div>
+
+  <h3>Usage Pattern</h3>
+  <pre>&lt;!-- URL pattern: https://unpkg.com/lucide-static/icons/{name}.svg --&gt;
+&lt;img src="https://unpkg.com/lucide-static/icons/home.svg" width="24" height="24" alt="Home"&gt;
+&lt;img src="https://unpkg.com/lucide-static/icons/search.svg" width="20" height="20" alt="Search"&gt;
+
+&lt;!-- Color via CSS filter (for tinting) --&gt;
+&lt;img src="https://unpkg.com/lucide-static/icons/heart.svg" width="24" height="24"
+     style="filter: invert(29%) sepia(96%) saturate(1420%) hue-rotate(330deg);"&gt;</pre>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     3. SIMPLE ICONS — Brand Logos
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>3. Simple Icons — Brand Logos</h2>
+  <p>Single-color SVG brand logos. CDN returns the SVG directly.</p>
+
+  <h3>Popular Brands</h3>
+  <div class="icon-row">
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/github" width="28" height="28">github</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/vercel" width="28" height="28">vercel</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/react/61DAFB" width="28" height="28">react</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/nextdotjs" width="28" height="28">nextdotjs</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="28" height="28">typescript</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="28" height="28">tailwindcss</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/docker/2496ED" width="28" height="28">docker</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/postgresql/4169E1" width="28" height="28">postgresql</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/stripe/635BFF" width="28" height="28">stripe</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/figma" width="28" height="28">figma</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/openai" width="28" height="28">openai</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/anthropic" width="28" height="28">anthropic</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/twitter" width="28" height="28">twitter</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/slack/4A154B" width="28" height="28">slack</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/discord/5865F2" width="28" height="28">discord</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/notion" width="28" height="28">notion</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="28" height="28">supabase</div>
+    <div class="icon-item"><img src="https://cdn.simpleicons.org/aws/FF9900" width="28" height="28">aws</div>
+  </div>
+
+  <h3>Usage Pattern</h3>
+  <pre>&lt;!-- Base URL: https://cdn.simpleicons.org/{slug} --&gt;
+
+&lt;!-- Default (brand color) --&gt;
+&lt;img src="https://cdn.simpleicons.org/github" width="24" height="24" alt="GitHub"&gt;
+
+&lt;!-- Custom hex color --&gt;
+&lt;img src="https://cdn.simpleicons.org/react/61DAFB" width="24" height="24" alt="React"&gt;
+
+&lt;!-- White (for dark backgrounds) --&gt;
+&lt;img src="https://cdn.simpleicons.org/github/white" width="24" height="24" alt="GitHub"&gt;
+
+&lt;!-- Black --&gt;
+&lt;img src="https://cdn.simpleicons.org/vercel/000000" width="24" height="24" alt="Vercel"&gt;</pre>
+
+  <h3>Demo: Tech Stack Badge Row</h3>
+  <div class="demo-card">
+    <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;">
+      <span style="font-size:0.875rem;color:#6b7280;margin-right:0.5rem;">Built with</span>
+      <img src="https://cdn.simpleicons.org/react/61DAFB" width="22" height="22" title="React">
+      <img src="https://cdn.simpleicons.org/nextdotjs" width="22" height="22" title="Next.js">
+      <img src="https://cdn.simpleicons.org/typescript/3178C6" width="22" height="22" title="TypeScript">
+      <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="22" height="22" title="Tailwind CSS">
+      <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="22" height="22" title="PostgreSQL">
+      <img src="https://cdn.simpleicons.org/vercel" width="22" height="22" title="Vercel">
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     4. REMIX ICONS
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>4. Remix Icons</h2>
+  <p>CSS class approach. All icons have <code>-line</code> (outline) and <code>-fill</code> variants.</p>
+
+  <h3>Common Icons</h3>
+  <div class="icon-row" style="font-size:1.5rem;">
+    <div class="icon-item"><i class="ri-home-line"></i>home-line</div>
+    <div class="icon-item"><i class="ri-search-line"></i>search-line</div>
+    <div class="icon-item"><i class="ri-user-line"></i>user-line</div>
+    <div class="icon-item"><i class="ri-settings-line"></i>settings-line</div>
+    <div class="icon-item"><i class="ri-notification-line"></i>notification</div>
+    <div class="icon-item"><i class="ri-heart-fill" style="color:#ef4444;"></i>heart-fill</div>
+    <div class="icon-item"><i class="ri-star-fill" style="color:#f59e0b;"></i>star-fill</div>
+    <div class="icon-item"><i class="ri-edit-line"></i>edit-line</div>
+    <div class="icon-item"><i class="ri-delete-bin-line"></i>delete-bin</div>
+    <div class="icon-item"><i class="ri-mail-line"></i>mail-line</div>
+    <div class="icon-item"><i class="ri-phone-line"></i>phone-line</div>
+    <div class="icon-item"><i class="ri-github-fill"></i>github-fill</div>
+    <div class="icon-item"><i class="ri-twitter-fill" style="color:#1da1f2;"></i>twitter-fill</div>
+    <div class="icon-item"><i class="ri-global-line"></i>global-line</div>
+    <div class="icon-item"><i class="ri-moon-line"></i>moon-line</div>
+    <div class="icon-item"><i class="ri-sun-line"></i>sun-line</div>
+    <div class="icon-item"><i class="ri-download-line"></i>download</div>
+    <div class="icon-item"><i class="ri-filter-line"></i>filter-line</div>
+  </div>
+
+  <h3>Usage Pattern</h3>
+  <pre>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css"&gt;
+
+&lt;!-- Outline (line) --&gt;
+&lt;i class="ri-home-line"&gt;&lt;/i&gt;
+
+&lt;!-- Fill --&gt;
+&lt;i class="ri-heart-fill" style="color: red;"&gt;&lt;/i&gt;
+
+&lt;!-- Sized --&gt;
+&lt;i class="ri-search-line" style="font-size: 1.5rem;"&gt;&lt;/i&gt;</pre>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     5. FEATHER ICONS
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>5. Feather Icons</h2>
+  <p>Add the script, use <code>data-feather</code> attribute, call <code>feather.replace()</code>.</p>
+
+  <h3>Common Icons</h3>
+  <div class="icon-row">
+    <div class="icon-item"><i data-feather="home"></i>home</div>
+    <div class="icon-item"><i data-feather="search"></i>search</div>
+    <div class="icon-item"><i data-feather="user"></i>user</div>
+    <div class="icon-item"><i data-feather="settings"></i>settings</div>
+    <div class="icon-item"><i data-feather="bell"></i>bell</div>
+    <div class="icon-item"><i data-feather="heart"></i>heart</div>
+    <div class="icon-item"><i data-feather="star"></i>star</div>
+    <div class="icon-item"><i data-feather="edit-2"></i>edit-2</div>
+    <div class="icon-item"><i data-feather="trash-2"></i>trash-2</div>
+    <div class="icon-item"><i data-feather="mail"></i>mail</div>
+    <div class="icon-item"><i data-feather="phone"></i>phone</div>
+    <div class="icon-item"><i data-feather="map-pin"></i>map-pin</div>
+    <div class="icon-item"><i data-feather="calendar"></i>calendar</div>
+    <div class="icon-item"><i data-feather="lock"></i>lock</div>
+    <div class="icon-item"><i data-feather="download"></i>download</div>
+    <div class="icon-item"><i data-feather="globe"></i>globe</div>
+    <div class="icon-item"><i data-feather="github"></i>github</div>
+    <div class="icon-item"><i data-feather="twitter"></i>twitter</div>
+    <div class="icon-item"><i data-feather="moon"></i>moon</div>
+    <div class="icon-item"><i data-feather="sun"></i>sun</div>
+  </div>
+
+  <h3>Usage Pattern</h3>
+  <pre>&lt;script src="https://unpkg.com/feather-icons"&gt;&lt;/script&gt;
+
+&lt;i data-feather="home"&gt;&lt;/i&gt;
+&lt;i data-feather="search" data-feather-color="#6b7280"&gt;&lt;/i&gt;
+
+&lt;script&gt;
+  feather.replace({ 'stroke-width': 1.5, width: 20, height: 20 });
+&lt;/script&gt;</pre>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     6. GILBARBARA LOGOS (colored, img)
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>6. Gilbarbara Logos — Colored Tech Logos</h2>
+  <p>Full-color SVG logos for tech stacks. No CSS needed, just <code>&lt;img&gt;</code> tags.</p>
+
+  <div class="icon-row">
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/react.svg" height="36">react</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/nextjs.svg" height="36">nextjs</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/typescript-icon.svg" height="36">typescript</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/tailwindcss-icon.svg" height="36">tailwindcss</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/nodejs-icon.svg" height="36">nodejs</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/docker-icon.svg" height="36">docker</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/postgresql.svg" height="36">postgresql</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/redis.svg" height="36">redis</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/figma.svg" height="36">figma</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/vercel-icon.svg" height="36">vercel</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/aws.svg" height="36">aws</div>
+    <div class="icon-item"><img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/python.svg" height="36">python</div>
+  </div>
+
+  <pre>&lt;!-- URL pattern: https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/{name}.svg --&gt;
+&lt;img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/react.svg" height="40" alt="React"&gt;
+&lt;img src="https://cdn.jsdelivr.net/npm/@gilbarbara/logos/logos/nextjs.svg" height="32" alt="Next.js"&gt;</pre>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     7. TABLER ICONS (img/CDN)
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>7. Tabler Icons (SVG via CDN)</h2>
+
+  <div class="icon-row">
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/home.svg" width="24" height="24">home</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/search.svg" width="24" height="24">search</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/user.svg" width="24" height="24">user</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/settings.svg" width="24" height="24">settings</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/brand-github.svg" width="24" height="24">brand-github</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/brand-twitter.svg" width="24" height="24">brand-twitter</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/brand-react.svg" width="24" height="24">brand-react</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/brand-nextjs.svg" width="24" height="24">brand-nextjs</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/brand-figma.svg" width="24" height="24">brand-figma</div>
+    <div class="icon-item"><img src="https://unpkg.com/@tabler/icons/icons/brand-vercel.svg" width="24" height="24">brand-vercel</div>
+  </div>
+
+  <pre>&lt;!-- URL pattern: https://unpkg.com/@tabler/icons/icons/{name}.svg --&gt;
+&lt;img src="https://unpkg.com/@tabler/icons/icons/home.svg" width="24" height="24" alt="Home"&gt;
+&lt;img src="https://unpkg.com/@tabler/icons/icons/brand-github.svg" width="24" height="24" alt="GitHub"&gt;</pre>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     8. HEROICONS (img/CDN)
+     ══════════════════════════════════════════ -->
+<section>
+  <h2>8. Heroicons (SVG via CDN)</h2>
+
+  <div class="icon-row">
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/home.svg" width="24" height="24">home</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/magnifying-glass.svg" width="24" height="24">magnifying-glass</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/user.svg" width="24" height="24">user</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/bell.svg" width="24" height="24">bell</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/envelope.svg" width="24" height="24">envelope</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/lock-closed.svg" width="24" height="24">lock-closed</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/trash.svg" width="24" height="24">trash</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/outline/pencil-square.svg" width="24" height="24">pencil-square</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/solid/home.svg" width="24" height="24">home (solid)</div>
+    <div class="icon-item"><img src="https://unpkg.com/heroicons/24/solid/star.svg" width="24" height="24">star (solid)</div>
+  </div>
+
+  <pre>&lt;!-- Outline: https://unpkg.com/heroicons/24/outline/{name}.svg --&gt;
+&lt;!-- Solid:   https://unpkg.com/heroicons/24/solid/{name}.svg --&gt;
+&lt;!-- Mini:    https://unpkg.com/heroicons/20/solid/{name}.svg --&gt;
+&lt;img src="https://unpkg.com/heroicons/24/outline/home.svg" width="24" height="24" alt="Home"&gt;
+&lt;img src="https://unpkg.com/heroicons/24/solid/heart.svg" width="24" height="24" alt="Heart"&gt;</pre>
+</section>
+
+<script>
+  feather.replace({ 'stroke-width': 1.5, width: 24, height: 24 });
+</script>
+</body>
+</html>
